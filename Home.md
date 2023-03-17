@@ -19,32 +19,32 @@
 ## División del trabajo:
 
 ### > Matrizes:---(A repartir entre los 4).
-*  Calcular máximo (Nacho).
-*  Calcular mínimo (Enrique).
-*  Calcular la mediana (Patri).
-*  Calcular la media (Diego)
-*  Ordenar un Array de menor a mayor.(Enrique)
+*  Calcular máximo. (Nacho)
+*  Calcular mínimo. (Enrique)
+*  Calcular la mediana. (Patri)
+*  Calcular la media. (Diego)
+*  Ordenar un Array de menor a mayor. (Enrique)
 
-### > Números:---(Patri y Diego).
-* Calcular si el número es primo.
-* Calcular el factorial.
-* Dado un número en segundos, devolver horas y minutos (3680 segundos son 1 hora, 1 min, y 20 segundos).
-* Devolver los primeros 15 números de la serie de Pell.
-* Devolver si un número es un número de Armstrong o no.
-* Devolver si un número es un número de la suerte o no.
+### > Números:---(Diego y Patri).
+* Calcular si el número es primo. (Diego)
+* Calcular el factorial. (Patri)
+* Dado un número en segundos, devolver horas y minutos (3680 segundos son 1 hora, 1 min, y 20 segundos). (Diego)
+* Devolver los primeros 15 números de la serie de Pell. (Patri)
+* Devolver si un número es un número de Armstrong o no. (Diego)
+* Devolver si un número es un número de la suerte o no. (Patri)
 
-### > Palabras:---(Diego y Patri).
- * Calcular la longitud de un nombre
-*  Escribir el nombre todo en mayúsculas y todo en minúsculas
-*  Devolver el número de ocurrencias de una letra
-*  Dados dos Strings distintos, hacer que se repitan las veces que informe el usuario.
-*  Dado un String, repetir cada ocurrencia de su letra. Por ejemplo: NBA se convierte en NNBBAA, Madrid en MMaaddrriidd.
-*  Dado dos Strings, borrar del primero las apariencias del segundo. Por ejemplo, dado Real Zaragoza es de la realeza y Real¸ la función devolverá Zaragoza es de laeza.
+### > Palabras:---(Patri y Diego).
+* Calcular la longitud de un nombre. (Patri)
+*  Escribir el nombre todo en mayúsculas y todo en minúsculas. (Diego)
+*  Devolver el número de ocurrencias de una letra. (Patri)
+*  Dados dos Strings distintos, hacer que se repitan las veces que informe el usuario. (Diego)
+*  Dado un String, repetir cada ocurrencia de su letra. Por ejemplo: NBA se convierte en NNBBAA, Madrid en MMaaddrriidd. (Patri)
+*  Dado dos Strings, borrar del primero las apariencias del segundo. Por ejemplo, dado Real Zaragoza es de la realeza y Real¸ la función devolverá Zaragoza es de laeza. (Diego)
 
 ### >  Decimales:---(Nacho).
-*  Redondear el número al alza
-*  Eliminar los decimales del número
-*  Dados tres coeficientes ejecutar la ecuación de segundo grado
+*  Redondear el número al alza. (Nacho)
+*  Eliminar los decimales del número. (Nacho)
+*  Dados tres coeficientes ejecutar la ecuación de segundo grado. (Nacho)
 
 
 
