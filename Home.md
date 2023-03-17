@@ -18,14 +18,14 @@
 
 ## División del trabajo:
 
-### > Matriz:---(A repartir entre los 4).
+### > Matrizes:---(A repartir entre los 4).
 *  Calcular máximo (Nacho).
 *  Calcular mínimo (Enrique).
 *  Calcular la mediana (Patri).
 *  Calcular la media (Diego)
 *  Ordenar un Array de menor a mayor.(Enrique)
 
-### > Numero:---(Patri y Diego).
+### > Números:---(Patri y Diego).
 * Calcular si el número es primo.
 * Calcular el factorial.
 * Dado un número en segundos, devolver horas y minutos (3680 segundos son 1 hora, 1 min, y 20 segundos).
@@ -33,7 +33,7 @@
 * Devolver si un número es un número de Armstrong o no.
 * Devolver si un número es un número de la suerte o no.
 
-### > Palabra:---(Diego y Patri).
+### > Palabras:---(Diego y Patri).
  * Calcular la longitud de un nombre
 *  Escribir el nombre todo en mayúsculas y todo en minúsculas
 *  Devolver el número de ocurrencias de una letra
