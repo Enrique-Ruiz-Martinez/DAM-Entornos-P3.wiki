@@ -22,7 +22,7 @@
 *  Calcular máximo (Nacho).
 *  Calcular mínimo (Enrique).
 *  Calcular la mediana (Patri).
-*  Calcular la media (Oscar)
+*  Calcular la media (Diego)
 *  Ordenar un Array de menor a mayor.(Enrique)
 
 ### > Numero:---(Patri y Diego).
