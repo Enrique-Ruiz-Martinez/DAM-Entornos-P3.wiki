@@ -18,7 +18,7 @@
 
 ## División del trabajo:
 
-### > Matrizes:---(A repartir entre los 4).
+### > Matrices:---(A repartir entre los 4).
 *  Calcular máximo. (Nacho)
 *  Calcular mínimo. (Enrique)
 *  Calcular la mediana. (Patri)
